@@ -3,7 +3,7 @@
 ### 1️⃣ Clone the Repository
 
 ```
-    git clone https://github.com/KzRaihan/Complete-Agentic-AI-.git
+    git clone https://github.com/KzRaihan/Researcher_LangChain_Multi_Agent.git
 ```
 
 ### 2️⃣ Create a Virtual Environment
